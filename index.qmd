@@ -80,10 +80,10 @@ Start at Topic 01 if the language is new. If you are revising a clinical paper o
 
 <!--
 
-::: {.semester-heading}
-# Semester 2
-<span>How do we trust—or distrust—evidence?</span>
-:::
+#::: {.semester-heading}
+## Semester 2
+##<span>How do we trust—or distrust—evidence?</span>
+##:::
 
 <div class="topic-grid">
 <a class="topic-card placeholder" href="S2_T09_AskingClinicalQuestions/index.html"><span class="number">TOPIC 09</span><span class="topic-title">Asking clinical questions</span><span class="topic-description">Turn clinical uncertainty into focused questions using PICO and meaningful outcomes.</span></a>
