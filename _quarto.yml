@@ -26,14 +26,14 @@ project:
     - S1_T06_Regression/index.qmd
     - S1_T07_EstimationPrediction/index.qmd
     - S1_T08_ClinicalDecisionMaking/index.qmd
-    #- S2_T09_AskingClinicalQuestions/index.qmd
-    #- S2_T10_FindingEvidence/index.qmd
-    #- S2_T11_StrengthOfEvidence/index.qmd
-    #- S2_T12_DistortedEvidence/index.qmd
-    #- S2_T13_BeingMisled/index.qmd
-    #- S2_T14_SystematicJudgement/index.qmd
-    #- S2_T15_ResultsMeaning/index.qmd
-    #- S2_T16_UsingEvidence/index.qmd
+    - S2_T09_AskingClinicalQuestions/index.qmd
+    - S2_T10_FindingEvidence/index.qmd
+    - S2_T11_StrengthOfEvidence/index.qmd
+    - S2_T12_DistortedEvidence/index.qmd
+    - S2_T13_BeingMisled/index.qmd
+    - S2_T14_SystematicJudgement/index.qmd
+    - S2_T15_ResultsMeaning/index.qmd
+    - S2_T16_UsingEvidence/index.qmd
 
 website:
   title: "Research & Evidence-Based Medicine"
@@ -91,24 +91,24 @@ website:
             text: "07 · Estimation vs prediction"
           - href: S1_T08_ClinicalDecisionMaking/index.qmd
             text: "08 · Clinical decision making"
-     # - section: "Semester 2 · How do we trust evidence?"
-      #  contents:
-       #   - href: S2_T09_AskingClinicalQuestions/index.qmd
-        #    text: "09 · Asking clinical questions"
-         # - href: S2_T10_FindingEvidence/index.qmd
-          #  text: "10 · Finding the right evidence"
-        #  - href: S2_T11_StrengthOfEvidence/index.qmd
-          #  text: "11 · The strength of evidence"
-         # - href: S2_T12_DistortedEvidence/index.qmd
-          #  text: "12 · How evidence gets distorted"
-        #  - href: S2_T13_BeingMisled/index.qmd
-         #   text: "13 · Are we being misled?"
-         # - href: S2_T14_SystematicJudgement/index.qmd
-         #   text: "14 · Systematic judgement"
-        #  - href: S2_T15_ResultsMeaning/index.qmd
-         #   text: "15 · What do the results mean?"
-        #  - href: S2_T16_UsingEvidence/index.qmd
-        #    text: "16 · How do I use evidence?"
+      - section: "Semester 2 · How do we trust evidence?"
+        contents:
+          - href: S2_T09_AskingClinicalQuestions/index.qmd
+            text: "09 · Asking clinical questions"
+          - href: S2_T10_FindingEvidence/index.qmd
+            text: "10 · Finding the right evidence"
+          - href: S2_T11_StrengthOfEvidence/index.qmd
+            text: "11 · The strength of evidence"
+          - href: S2_T12_DistortedEvidence/index.qmd
+            text: "12 · How evidence gets distorted"
+          - href: S2_T13_BeingMisled/index.qmd
+            text: "13 · Are we being misled?"
+          - href: S2_T14_SystematicJudgement/index.qmd
+            text: "14 · Systematic judgement"
+          - href: S2_T15_ResultsMeaning/index.qmd
+            text: "15 · What do the results mean?"
+          - href: S2_T16_UsingEvidence/index.qmd
+            text: "16 · How do I use evidence?"
       - section: "R Toolkit · Cross-semester reference"
         contents:
           - href: R_Toolkit/index.qmd
