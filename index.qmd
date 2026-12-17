@@ -77,26 +77,21 @@ Start at Topic 01 if the language is new. If you are revising a clinical paper o
   mutate(...)</code></pre>
 :::
 
-
-```{r, include = FALSE}
-#::: {.semester-heading}
+::: {.semester-heading}
 ## Semester 2
-##<span>How do we trust—or distrust—evidence?</span>
-##:::
-  
-#  <div class="topic-grid">
-#<a class="topic-card placeholder" #href="S2_T09_AskingClinicalQuestions/index.html"><span #class="number">TOPIC 09</span><span class="topic-title">Asking clinical #questions</span><span class="topic-description">Turn clinical uncertainty #into focused questions using PICO and meaningful outcomes.</span></a>
-#<a class="topic-card placeholder" #href="S2_T10_FindingEvidence/index.html"><span class="number">TOPIC #10</span><span class="topic-title">Finding the right evidence</span><span #class="topic-description">Search strategically, distinguish relevance #from quality, and recognise missing evidence.</span></a>
-#<a class="topic-card placeholder" #href="S2_T11_StrengthOfEvidence/index.html"><span class="number">TOPIC #11</span><span class="topic-title">The strength of evidence</span><span #class="topic-description">Study design, validity, evidence hierarchies, #and what each design can support.</span></a>
-#<a class="topic-card placeholder" #href="S2_T12_DistortedEvidence/index.html"><span class="number">TOPIC #12</span><span class="topic-title">How evidence gets #distorted</span><span class="topic-description">Selection, measurement, #information bias, confounding, and their direction of effect.</span></a>
-#<a class="topic-card placeholder" #href="S2_T13_BeingMisled/index.html"><span class="number">TOPIC #13</span><span class="topic-title">Are we being misled?</span><span #class="topic-description">Selective reporting, outcome bias, cognitive #bias, and persuasive presentation.</span></a>
-#<a class="topic-card placeholder" #href="S2_T14_SystematicJudgement/index.html"><span class="number">TOPIC #14</span><span class="topic-title">Systematic judgement</span><span #class="topic-description">Appraise validity, results, and applicability #with a repeatable framework.</span></a>
-#<a class="topic-card placeholder" #href="S2_T15_ResultsMeaning/index.html"><span class="number">TOPIC #15</span><span class="topic-title">What do the results mean?</span><span #class="topic-description">Statistical and clinical significance, #uncertainty, context, and conflicting evidence.</span></a>
-#<a class="topic-card placeholder" #href="S2_T16_UsingEvidence/index.html"><span class="number">TOPIC #16</span><span class="topic-title">How do I use evidence?</span><span #class="topic-description">Apply evidence to individual patients and #define what should change in practice.</span></a>
-#</div>
-```
+<span>How do we trust—or distrust—evidence?</span>
+:::
 
-
+<div class="topic-grid">
+<a class="topic-card placeholder" href="S2_T09_AskingClinicalQuestions/index.html"><span class="number">TOPIC 09</span><span class="topic-title">Asking clinical questions</span><span class="topic-description">Turn clinical uncertainty into focused questions using PICO and meaningful outcomes.</span></a>
+<a class="topic-card placeholder" href="S2_T10_FindingEvidence/index.html"><span class="number">TOPIC 10</span><span class="topic-title">Finding the right evidence</span><span class="topic-description">Search strategically, distinguish relevance from quality, and recognise missing evidence.</span></a>
+<a class="topic-card placeholder" href="S2_T11_StrengthOfEvidence/index.html"><span class="number">TOPIC 11</span><span class="topic-title">The strength of evidence</span><span class="topic-description">Study design, validity, evidence hierarchies, and what each design can support.</span></a>
+<a class="topic-card placeholder" href="S2_T12_DistortedEvidence/index.html"><span class="number">TOPIC 12</span><span class="topic-title">How evidence gets distorted</span><span class="topic-description">Selection, measurement, information bias, confounding, and their direction of effect.</span></a>
+<a class="topic-card placeholder" href="S2_T13_BeingMisled/index.html"><span class="number">TOPIC 13</span><span class="topic-title">Are we being misled?</span><span class="topic-description">Selective reporting, outcome bias, cognitive bias, and persuasive presentation.</span></a>
+<a class="topic-card placeholder" href="S2_T14_SystematicJudgement/index.html"><span class="number">TOPIC 14</span><span class="topic-title">Systematic judgement</span><span class="topic-description">Appraise validity, results, and applicability with a repeatable framework.</span></a>
+<a class="topic-card placeholder" href="S2_T15_ResultsMeaning/index.html"><span class="number">TOPIC 15</span><span class="topic-title">What do the results mean?</span><span class="topic-description">Statistical and clinical significance, uncertainty, context, and conflicting evidence.</span></a>
+<a class="topic-card placeholder" href="S2_T16_UsingEvidence/index.html"><span class="number">TOPIC 16</span><span class="topic-title">How do I use evidence?</span><span class="topic-description">Apply evidence to individual patients and define what should change in practice.</span></a>
+</div>
 
 ## The weekly rhythm
 
